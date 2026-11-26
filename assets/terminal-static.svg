@@ -1,36 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="858" viewBox="0 0 900 858" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="898" viewBox="0 0 900 898" role="img" aria-labelledby="title desc">
 <title id="title">moezii — Systems Software Engineer</title>
-<desc id="desc">Systems software engineer: backend services, cloud infrastructure, and mobile apps. Distributed systems, low-latency media/control, concurrent event processing, blockchain, and parallel state-space search. Native clients, backend services, and protocols: scheduling, message ordering, backpressure, and idempotency under load. Embedded systems, control interfaces, live video/telemetry relays, custom input handling. Network infrastructure, VPNs, secure tunnels, self-hosted services, agentic systems. Research interests: Windows internals and APIs, browser sandbox escapes, firmware reversing, and code-execution chains. Authentication and WAF bypasses, parser differentials, protocol abuse, and automated reconnaissance. Cloud IAM misconfigurations, authorization bypasses, cross-tenant isolation. Software supply chain: package-manager execution-policy bypasses and CI/CD credential exposure. Tools: Burp Suite, Nmap, Wireshark, ffuf, Nuclei, Ghidra, WinDbg. Stack: Rust / Tokio · Go / Gin; Elixir / Phoenix / OTP; C++23 / Win32 / D3D11; Python / FastAPI · MCP · ONNX; React · Next.js · TypeScript; React Native · Flutter · Expo; Broadway · RabbitMQ · AMQP; Media transport · IPC · RPC; SQL · NoSQL · vector stores; Linux · Docker · VMware; Nginx · AWS / GCP; VPNs · Overlay Networks · P2P. 952 contributions, current streak 4 days, longest streak 9 days.</desc>
-<defs><radialGradient id="top-sheen" cx="50%" cy="0%" r="65%"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.045"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></radialGradient><pattern id="micro-grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.85" fill="#ffffff" fill-opacity="0.045"/></pattern><clipPath id="sheet-clip"><rect x="0.5" y="0.5" width="899" height="857" rx="14"/></clipPath></defs>
+<desc id="desc">Systems software engineer: backend services, cloud infrastructure, and mobile apps. Distributed systems, low-latency media/control, concurrent event processing, blockchain, and parallel state-space search. Native clients, backend services, and protocols: scheduling, message ordering, backpressure, and idempotency under load. Embedded systems, control interfaces, live video/telemetry relays, custom input handling. Network infrastructure, VPNs, secure tunnels, self-hosted services, agentic systems. Research interests: 0-day research &amp; Windows internals: privilege escalation, UAC bypasses, reverse engineering (IDA / Ghidra), browser sandbox escapes, and code-execution chains. Web &amp; offensive security: Broken Access Control (BAC), XSS (stored, reflected, DOM-based), authentication and WAF bypasses, parser differentials, and protocol abuse. Crypto &amp; cloud security: hot wallet drain attacks, transaction/approval abuse, cloud IAM misconfigurations, cross-tenant isolation, and software supply-chain exposure. Tools: Burp Suite, Nmap, Nuclei, IDA, Ghidra, Wireshark. Stack: Rust / Tokio · Go / Gin; Elixir / Phoenix / OTP; C++23 / Win32 / D3D11; Python / FastAPI · MCP · ONNX; React · Next.js · TypeScript; React Native · Flutter · Expo; Broadway · RabbitMQ · AMQP; Media transport · IPC · RPC; SQL · NoSQL · vector stores; Linux · Docker · VMware; Nginx · AWS / GCP; VPNs · Overlay Networks · P2P. 952 contributions, current streak 4 days, longest streak 9 days.</desc>
+<defs><radialGradient id="top-sheen" cx="50%" cy="0%" r="65%"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.045"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></radialGradient><pattern id="micro-grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.85" fill="#ffffff" fill-opacity="0.045"/></pattern><clipPath id="sheet-clip"><rect x="0.5" y="0.5" width="899" height="897" rx="14"/></clipPath></defs>
 <style>
           .card { animation: card-in 320ms cubic-bezier(0.23, 1, 0.32, 1) both; }
           @keyframes card-in {
             from { opacity: 0; transform: translateY(6px); }
             to { opacity: 1; transform: translateY(0); }
           }
-          .pulse-ring {
-            transform-box: fill-box;
-            transform-origin: center;
-            animation: pulse 2.8s ease-in-out infinite;
-          }
-          @keyframes pulse {
-            0%, 100% { opacity: 0.28; transform: scale(1); }
-            50% { opacity: 0.08; transform: scale(1.38); }
-          }
           @media (prefers-reduced-motion: reduce) {
-            .card, .pulse-ring { animation: none !important; }
+            .card { animation: none !important; }
           }
-        .card, .pulse-ring { animation: none !important; }</style>
-<g clip-path="url(#sheet-clip)"><rect width="900" height="858" fill="#0a0a0c"/><rect width="900" height="858" fill="url(#micro-grid)"/><rect width="900" height="280" fill="url(#top-sheen)"/></g>
-<rect x="0.5" y="0.5" width="899" height="857" rx="14" fill="none" stroke="#222227" stroke-width="1"/>
+        .card { animation: none !important; }</style>
+<g clip-path="url(#sheet-clip)"><rect width="900" height="898" fill="#0a0a0c"/><rect width="900" height="898" fill="url(#micro-grid)"/><rect width="900" height="280" fill="url(#top-sheen)"/></g>
+<rect x="0.5" y="0.5" width="899" height="897" rx="14" fill="none" stroke="#222227" stroke-width="1"/>
 <path d="M15 1.5H885" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
 <g data-card="header" data-bounds="18 18 864 126" class="card" style="animation-delay:0.000s">
 <rect x="18" y="18" width="864" height="126" rx="10" fill="#111114" stroke="#222228" stroke-width="1"/>
 <path d="M29 19H871" stroke="#ffffff" stroke-opacity="0.055" stroke-width="1"/>
-<circle class="pulse-ring" cx="42" cy="42" r="6.5" fill="#34d399" opacity="0.22"/>
-<circle cx="42" cy="42" r="3.1" fill="#34d399"/>
-<text x="54" y="46" fill="#b4b4c0" font-size="11.5" font-weight="500" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace">@moezii</text>
-<text x="862" y="46" fill="#767682" font-size="10.5" font-weight="500" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" text-anchor="end" letter-spacing="0.08em">ACTIVE  ·  BERLIN</text>
+<text x="38" y="46" fill="#b4b4c0" font-size="11.5" font-weight="500" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace">@moezii</text>
 <text x="38" y="76" fill="#f4f4f6" font-size="22.5" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Inter, Helvetica, Arial, sans-serif" letter-spacing="-0.025em">Systems Software Engineer</text>
 <text x="862" y="74" fill="#767682" font-size="10.5" font-weight="500" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" text-anchor="end" letter-spacing="0.08em">BACKEND  ·  CLOUD  ·  MOBILE  ·  SECURITY</text>
 <line x1="38" y1="92" x2="862" y2="92" stroke="#1e1e24" stroke-width="1"/>
@@ -50,8 +38,7 @@
 <g data-card="engineering" data-bounds="18 156 532 276" class="card" style="animation-delay:0.050s">
 <rect x="18" y="156" width="532" height="276" rx="10" fill="#111114" stroke="#222228" stroke-width="1"/>
 <path d="M29 157H539" stroke="#ffffff" stroke-opacity="0.055" stroke-width="1"/>
-<text x="38" y="182" fill="#34d399" font-size="10.5" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="0.08em">01</text>
-<text x="60" y="182" fill="#767682" font-size="10.5" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="0.09em">ENGINEERING</text>
+<text x="38" y="182" fill="#767682" font-size="10.5" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="0.09em">ENGINEERING</text>
 <text x="530" y="182" fill="#52525c" font-size="10.5" font-weight="400" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" text-anchor="end">systems · protocols · runtime</text>
 <line x1="38" y1="192" x2="530" y2="192" stroke="#1e1e24" stroke-width="1"/>
 <text x="38" y="214" font-size="13.2" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Inter, Helvetica, Arial, sans-serif"><tspan fill="#f4f4f6" font-weight="500">Systems software engineer</tspan><tspan fill="#b4b4c0">: backend services, cloud infrastructure, and</tspan></text>
@@ -64,41 +51,39 @@
 <text x="38" y="387.5" font-size="13.2" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Inter, Helvetica, Arial, sans-serif"><tspan fill="#b4b4c0">input handling. </tspan><tspan fill="#f4f4f6" font-weight="500">Network infrastructure</tspan><tspan fill="#b4b4c0">, VPNs, secure tunnels, self-hosted</tspan></text>
 <text x="38" y="408.0" font-size="13.2" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Inter, Helvetica, Arial, sans-serif"><tspan fill="#b4b4c0">services, agentic systems.</tspan></text>
 </g>
-<g data-card="research" data-bounds="18 444 532 272" class="card" style="animation-delay:0.100s">
-<rect x="18" y="444" width="532" height="272" rx="10" fill="#111114" stroke="#222228" stroke-width="1"/>
+<g data-card="research" data-bounds="18 444 532 312" class="card" style="animation-delay:0.100s">
+<rect x="18" y="444" width="532" height="312" rx="10" fill="#111114" stroke="#222228" stroke-width="1"/>
 <path d="M29 445H539" stroke="#ffffff" stroke-opacity="0.055" stroke-width="1"/>
-<text x="38" y="470" fill="#34d399" font-size="10.5" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="0.08em">02</text>
-<text x="60" y="470" fill="#767682" font-size="10.5" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="0.09em">SECURITY RESEARCH</text>
-<text x="530" y="470" fill="#52525c" font-size="10.5" font-weight="400" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" text-anchor="end">internals · cloud · supply chain</text>
+<text x="38" y="470" fill="#767682" font-size="10.5" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="0.09em">SECURITY RESEARCH</text>
+<text x="530" y="470" fill="#52525c" font-size="10.5" font-weight="400" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" text-anchor="end">0-days · web · crypto · cloud</text>
 <line x1="38" y1="480" x2="530" y2="480" stroke="#1e1e24" stroke-width="1"/>
-<text x="38" y="502" font-size="13.2" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Inter, Helvetica, Arial, sans-serif"><tspan fill="#f4f4f6" font-weight="500">Windows internals and APIs</tspan><tspan fill="#b4b4c0">, browser sandbox escapes, firmware reversing,</tspan></text>
-<text x="38" y="522.5" font-size="13.2" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Inter, Helvetica, Arial, sans-serif"><tspan fill="#b4b4c0">and code-execution chains.</tspan></text>
-<text x="38" y="553.0" font-size="13.2" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Inter, Helvetica, Arial, sans-serif"><tspan fill="#f4f4f6" font-weight="500">Authentication and WAF bypasses</tspan><tspan fill="#b4b4c0">, parser differentials, protocol abuse, and</tspan></text>
-<text x="38" y="573.5" font-size="13.2" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Inter, Helvetica, Arial, sans-serif"><tspan fill="#b4b4c0">automated reconnaissance.</tspan></text>
-<text x="38" y="604.0" font-size="13.2" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Inter, Helvetica, Arial, sans-serif"><tspan fill="#f4f4f6" font-weight="500">Cloud IAM misconfigurations</tspan><tspan fill="#b4b4c0">, authorization bypasses, cross-tenant isolation.</tspan></text>
-<text x="38" y="624.5" font-size="13.2" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Inter, Helvetica, Arial, sans-serif"><tspan fill="#f4f4f6" font-weight="500">Software supply chain</tspan><tspan fill="#b4b4c0">: package-manager execution-policy bypasses and</tspan></text>
-<text x="38" y="645.0" font-size="13.2" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Inter, Helvetica, Arial, sans-serif"><tspan fill="#b4b4c0">CI/CD credential exposure.</tspan></text>
-<line x1="38" y1="664" x2="530" y2="664" stroke="#1e1e24" stroke-width="1"/>
-<rect x="38" y="676" width="80" height="24" rx="6" fill="#17171c" stroke="#27272f" stroke-width="1"/>
-<text x="78.0" y="691.74" fill="#d4d4dc" font-size="11" font-weight="500" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" text-anchor="middle">Burp Suite</text>
-<rect x="124" y="676" width="40" height="24" rx="6" fill="#17171c" stroke="#27272f" stroke-width="1"/>
-<text x="144.0" y="691.74" fill="#d4d4dc" font-size="11" font-weight="500" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" text-anchor="middle">Nmap</text>
-<rect x="170" y="676" width="73" height="24" rx="6" fill="#17171c" stroke="#27272f" stroke-width="1"/>
-<text x="206.5" y="691.74" fill="#d4d4dc" font-size="11" font-weight="500" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" text-anchor="middle">Wireshark</text>
-<rect x="249" y="676" width="40" height="24" rx="6" fill="#17171c" stroke="#27272f" stroke-width="1"/>
-<text x="269.0" y="691.74" fill="#d4d4dc" font-size="11" font-weight="500" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" text-anchor="middle">ffuf</text>
-<rect x="295" y="676" width="54" height="24" rx="6" fill="#17171c" stroke="#27272f" stroke-width="1"/>
-<text x="322.0" y="691.74" fill="#d4d4dc" font-size="11" font-weight="500" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" text-anchor="middle">Nuclei</text>
-<rect x="355" y="676" width="54" height="24" rx="6" fill="#17171c" stroke="#27272f" stroke-width="1"/>
-<text x="382.0" y="691.74" fill="#d4d4dc" font-size="11" font-weight="500" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" text-anchor="middle">Ghidra</text>
-<rect x="415" y="676" width="54" height="24" rx="6" fill="#17171c" stroke="#27272f" stroke-width="1"/>
-<text x="442.0" y="691.74" fill="#d4d4dc" font-size="11" font-weight="500" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" text-anchor="middle">WinDbg</text>
+<text x="38" y="502" font-size="13.2" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Inter, Helvetica, Arial, sans-serif"><tspan fill="#f4f4f6" font-weight="500">0-day research &amp; Windows internals</tspan><tspan fill="#b4b4c0">: privilege escalation, UAC bypasses,</tspan></text>
+<text x="38" y="522.5" font-size="13.2" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Inter, Helvetica, Arial, sans-serif"><tspan fill="#b4b4c0">reverse engineering (IDA / Ghidra), browser sandbox escapes, and</tspan></text>
+<text x="38" y="543.0" font-size="13.2" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Inter, Helvetica, Arial, sans-serif"><tspan fill="#b4b4c0">code-execution chains.</tspan></text>
+<text x="38" y="573.5" font-size="13.2" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Inter, Helvetica, Arial, sans-serif"><tspan fill="#f4f4f6" font-weight="500">Web &amp; offensive security</tspan><tspan fill="#b4b4c0">: Broken Access Control (BAC), XSS (stored,</tspan></text>
+<text x="38" y="594.0" font-size="13.2" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Inter, Helvetica, Arial, sans-serif"><tspan fill="#b4b4c0">reflected, DOM-based), authentication and WAF bypasses, parser</tspan></text>
+<text x="38" y="614.5" font-size="13.2" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Inter, Helvetica, Arial, sans-serif"><tspan fill="#b4b4c0">differentials, and protocol abuse.</tspan></text>
+<text x="38" y="645.0" font-size="13.2" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Inter, Helvetica, Arial, sans-serif"><tspan fill="#f4f4f6" font-weight="500">Crypto &amp; cloud security</tspan><tspan fill="#b4b4c0">: hot wallet drain attacks, transaction/approval abuse,</tspan></text>
+<text x="38" y="665.5" font-size="13.2" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Inter, Helvetica, Arial, sans-serif"><tspan fill="#b4b4c0">cloud IAM misconfigurations, cross-tenant isolation, and software</tspan></text>
+<text x="38" y="686.0" font-size="13.2" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Inter, Helvetica, Arial, sans-serif"><tspan fill="#b4b4c0">supply-chain exposure.</tspan></text>
+<line x1="38" y1="704.5" x2="530" y2="704.5" stroke="#1e1e24" stroke-width="1"/>
+<rect x="38" y="716.5" width="80" height="24" rx="6" fill="#17171c" stroke="#27272f" stroke-width="1"/>
+<text x="78.0" y="732.24" fill="#d4d4dc" font-size="11" font-weight="500" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" text-anchor="middle">Burp Suite</text>
+<rect x="124" y="716.5" width="40" height="24" rx="6" fill="#17171c" stroke="#27272f" stroke-width="1"/>
+<text x="144.0" y="732.24" fill="#d4d4dc" font-size="11" font-weight="500" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" text-anchor="middle">Nmap</text>
+<rect x="170" y="716.5" width="54" height="24" rx="6" fill="#17171c" stroke="#27272f" stroke-width="1"/>
+<text x="197.0" y="732.24" fill="#d4d4dc" font-size="11" font-weight="500" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" text-anchor="middle">Nuclei</text>
+<rect x="230" y="716.5" width="34" height="24" rx="6" fill="#17171c" stroke="#27272f" stroke-width="1"/>
+<text x="247.0" y="732.24" fill="#d4d4dc" font-size="11" font-weight="500" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" text-anchor="middle">IDA</text>
+<rect x="270" y="716.5" width="54" height="24" rx="6" fill="#17171c" stroke="#27272f" stroke-width="1"/>
+<text x="297.0" y="732.24" fill="#d4d4dc" font-size="11" font-weight="500" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" text-anchor="middle">Ghidra</text>
+<rect x="330" y="716.5" width="73" height="24" rx="6" fill="#17171c" stroke="#27272f" stroke-width="1"/>
+<text x="366.5" y="732.24" fill="#d4d4dc" font-size="11" font-weight="500" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" text-anchor="middle">Wireshark</text>
 </g>
-<g data-card="stack" data-bounds="562 156 320 560" class="card" style="animation-delay:0.080s">
-<rect x="562" y="156" width="320" height="560" rx="10" fill="#111114" stroke="#222228" stroke-width="1"/>
+<g data-card="stack" data-bounds="562 156 320 600" class="card" style="animation-delay:0.080s">
+<rect x="562" y="156" width="320" height="600" rx="10" fill="#111114" stroke="#222228" stroke-width="1"/>
 <path d="M573 157H871" stroke="#ffffff" stroke-opacity="0.055" stroke-width="1"/>
-<text x="582" y="182" fill="#34d399" font-size="10.5" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="0.08em">03</text>
-<text x="604" y="182" fill="#767682" font-size="10.5" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="0.09em">CORE STACK</text>
+<text x="582" y="182" fill="#767682" font-size="10.5" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="0.09em">CORE STACK</text>
 <text x="862" y="182" fill="#52525c" font-size="10.5" font-weight="400" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" text-anchor="end">12 layers</text>
 <line x1="582" y1="192" x2="862" y2="192" stroke="#1e1e24" stroke-width="1"/>
 <text x="582" y="214" fill="#767682" font-size="9.8" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="0.09em">SYSTEMS &amp; BACKEND</text>
@@ -110,49 +95,48 @@
 <text x="593" y="282" font-size="12" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace"><tspan fill="#f4f4f6">C++23</tspan><tspan fill="#52525c"> / </tspan><tspan fill="#f4f4f6">Win32</tspan><tspan fill="#52525c"> / </tspan><tspan fill="#f4f4f6">D3D11</tspan></text>
 <rect x="582" y="299" width="3" height="3" rx="1" fill="#52525c"/>
 <text x="593" y="306" font-size="12" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace"><tspan fill="#f4f4f6">Python</tspan><tspan fill="#52525c"> / </tspan><tspan fill="#f4f4f6">FastAPI</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">MCP</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">ONNX</tspan></text>
-<line x1="582" y1="330.2" x2="862" y2="330.2" stroke="#1e1e24" stroke-width="1"/>
-<text x="582" y="359.3333333333333" fill="#767682" font-size="9.8" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="0.09em">WEB &amp; MOBILE</text>
-<rect x="582" y="372.3333333333333" width="3" height="3" rx="1" fill="#52525c"/>
-<text x="593" y="379.3333333333333" font-size="12" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace"><tspan fill="#f4f4f6">React</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">Next.js</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">TypeScript</tspan></text>
-<rect x="582" y="396.3333333333333" width="3" height="3" rx="1" fill="#52525c"/>
-<text x="593" y="403.3333333333333" font-size="12" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace"><tspan fill="#f4f4f6">React Native</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">Flutter</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">Expo</tspan></text>
-<line x1="582" y1="427.5" x2="862" y2="427.5" stroke="#1e1e24" stroke-width="1"/>
-<text x="582" y="456.66666666666663" fill="#767682" font-size="9.8" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="0.09em">MESSAGING &amp; DATA</text>
-<rect x="582" y="469.66666666666663" width="3" height="3" rx="1" fill="#52525c"/>
-<text x="593" y="476.66666666666663" font-size="12" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace"><tspan fill="#f4f4f6">Broadway</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">RabbitMQ</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">AMQP</tspan></text>
-<rect x="582" y="493.66666666666663" width="3" height="3" rx="1" fill="#52525c"/>
-<text x="593" y="500.66666666666663" font-size="12" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace"><tspan fill="#f4f4f6">Media transport</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">IPC</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">RPC</tspan></text>
-<rect x="582" y="517.6666666666666" width="3" height="3" rx="1" fill="#52525c"/>
-<text x="593" y="524.6666666666666" font-size="12" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace"><tspan fill="#f4f4f6">SQL</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">NoSQL</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">vector stores</tspan></text>
-<line x1="582" y1="548.8" x2="862" y2="548.8" stroke="#1e1e24" stroke-width="1"/>
-<text x="582" y="578.0" fill="#767682" font-size="9.8" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="0.09em">INFRA &amp; NETWORKING</text>
-<rect x="582" y="591.0" width="3" height="3" rx="1" fill="#52525c"/>
-<text x="593" y="598.0" font-size="12" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace"><tspan fill="#f4f4f6">Linux</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">Docker</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">VMware</tspan></text>
-<rect x="582" y="615.0" width="3" height="3" rx="1" fill="#52525c"/>
-<text x="593" y="622.0" font-size="12" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace"><tspan fill="#f4f4f6">Nginx</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">AWS</tspan><tspan fill="#52525c"> / </tspan><tspan fill="#f4f4f6">GCP</tspan></text>
-<rect x="582" y="639.0" width="3" height="3" rx="1" fill="#52525c"/>
-<text x="593" y="646.0" font-size="12" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace"><tspan fill="#f4f4f6">VPNs</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">Overlay Networks</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">P2P</tspan></text>
+<line x1="582" y1="336.8" x2="862" y2="336.8" stroke="#1e1e24" stroke-width="1"/>
+<text x="582" y="372.6666666666667" fill="#767682" font-size="9.8" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="0.09em">WEB &amp; MOBILE</text>
+<rect x="582" y="385.6666666666667" width="3" height="3" rx="1" fill="#52525c"/>
+<text x="593" y="392.6666666666667" font-size="12" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace"><tspan fill="#f4f4f6">React</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">Next.js</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">TypeScript</tspan></text>
+<rect x="582" y="409.6666666666667" width="3" height="3" rx="1" fill="#52525c"/>
+<text x="593" y="416.6666666666667" font-size="12" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace"><tspan fill="#f4f4f6">React Native</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">Flutter</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">Expo</tspan></text>
+<line x1="582" y1="447.5" x2="862" y2="447.5" stroke="#1e1e24" stroke-width="1"/>
+<text x="582" y="483.33333333333337" fill="#767682" font-size="9.8" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="0.09em">MESSAGING &amp; DATA</text>
+<rect x="582" y="496.33333333333337" width="3" height="3" rx="1" fill="#52525c"/>
+<text x="593" y="503.33333333333337" font-size="12" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace"><tspan fill="#f4f4f6">Broadway</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">RabbitMQ</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">AMQP</tspan></text>
+<rect x="582" y="520.3333333333334" width="3" height="3" rx="1" fill="#52525c"/>
+<text x="593" y="527.3333333333334" font-size="12" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace"><tspan fill="#f4f4f6">Media transport</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">IPC</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">RPC</tspan></text>
+<rect x="582" y="544.3333333333334" width="3" height="3" rx="1" fill="#52525c"/>
+<text x="593" y="551.3333333333334" font-size="12" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace"><tspan fill="#f4f4f6">SQL</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">NoSQL</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">vector stores</tspan></text>
+<line x1="582" y1="582.2" x2="862" y2="582.2" stroke="#1e1e24" stroke-width="1"/>
+<text x="582" y="618.0" fill="#767682" font-size="9.8" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="0.09em">INFRA &amp; NETWORKING</text>
+<rect x="582" y="631.0" width="3" height="3" rx="1" fill="#52525c"/>
+<text x="593" y="638.0" font-size="12" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace"><tspan fill="#f4f4f6">Linux</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">Docker</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">VMware</tspan></text>
+<rect x="582" y="655.0" width="3" height="3" rx="1" fill="#52525c"/>
+<text x="593" y="662.0" font-size="12" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace"><tspan fill="#f4f4f6">Nginx</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">AWS</tspan><tspan fill="#52525c"> / </tspan><tspan fill="#f4f4f6">GCP</tspan></text>
+<rect x="582" y="679.0" width="3" height="3" rx="1" fill="#52525c"/>
+<text x="593" y="686.0" font-size="12" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace"><tspan fill="#f4f4f6">VPNs</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">Overlay Networks</tspan><tspan fill="#52525c"> · </tspan><tspan fill="#f4f4f6">P2P</tspan></text>
 </g>
-<g data-card="activity" data-bounds="18 728 864 112" class="card" style="animation-delay:0.140s">
-<rect x="18" y="728" width="864" height="112" rx="10" fill="#111114" stroke="#222228" stroke-width="1"/>
-<path d="M29 729H871" stroke="#ffffff" stroke-opacity="0.055" stroke-width="1"/>
-<text x="38" y="752" fill="#34d399" font-size="10.5" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="0.08em">04</text>
-<text x="60" y="752" fill="#767682" font-size="10.5" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="0.09em">ACTIVITY</text>
-<text x="862" y="752" fill="#52525c" font-size="10.5" font-weight="400" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" text-anchor="end">github · updated 26 Nov 2026</text>
-<line x1="38" y1="763" x2="862" y2="763" stroke="#1e1e24" stroke-width="1"/>
-<text x="40.0" y="786" fill="#767682" font-size="10" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="0.08em">CONTRIBUTIONS</text>
-<text x="284.0" y="786" fill="#52525c" font-size="10.5" font-weight="400" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" text-anchor="end">since 17 Nov 2023</text>
-<text x="40.0" y="822" fill="#f4f4f6" font-size="26" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace">952</text>
-<text x="95.58" y="820" fill="#767682" font-size="12" font-weight="400" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace">total</text>
-<line x1="306.0" y1="774" x2="306.0" y2="826" stroke="#1e1e24" stroke-width="1"/>
-<text x="328.0" y="786" fill="#767682" font-size="10" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="0.08em">CURRENT STREAK</text>
-<text x="572.0" y="786" fill="#52525c" font-size="10.5" font-weight="400" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" text-anchor="end">23–26 Nov 2026</text>
-<text x="328.0" y="822" fill="#34d399" font-size="26" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace">4</text>
-<text x="351.86" y="820" fill="#767682" font-size="12" font-weight="400" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace">days</text>
-<line x1="594.0" y1="774" x2="594.0" y2="826" stroke="#1e1e24" stroke-width="1"/>
-<text x="616.0" y="786" fill="#767682" font-size="10" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="0.08em">LONGEST STREAK</text>
-<text x="860.0" y="786" fill="#52525c" font-size="10.5" font-weight="400" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" text-anchor="end">13–21 Aug 2026</text>
-<text x="616.0" y="822" fill="#f4f4f6" font-size="26" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace">9</text>
-<text x="639.86" y="820" fill="#767682" font-size="12" font-weight="400" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace">days</text>
+<g data-card="activity" data-bounds="18 768 864 112" class="card" style="animation-delay:0.140s">
+<rect x="18" y="768" width="864" height="112" rx="10" fill="#111114" stroke="#222228" stroke-width="1"/>
+<path d="M29 769H871" stroke="#ffffff" stroke-opacity="0.055" stroke-width="1"/>
+<text x="38" y="792" fill="#767682" font-size="10.5" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="0.09em">ACTIVITY</text>
+<text x="862" y="792" fill="#52525c" font-size="10.5" font-weight="400" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" text-anchor="end">github · updated 26 Nov 2026</text>
+<line x1="38" y1="803" x2="862" y2="803" stroke="#1e1e24" stroke-width="1"/>
+<text x="40.0" y="826" fill="#767682" font-size="10" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="0.08em">CONTRIBUTIONS</text>
+<text x="284.0" y="826" fill="#52525c" font-size="10.5" font-weight="400" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" text-anchor="end">since 17 Nov 2023</text>
+<text x="40.0" y="862" fill="#f4f4f6" font-size="26" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace">952</text>
+<text x="95.58" y="860" fill="#767682" font-size="12" font-weight="400" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace">total</text>
+<line x1="306.0" y1="814" x2="306.0" y2="866" stroke="#1e1e24" stroke-width="1"/>
+<text x="328.0" y="826" fill="#767682" font-size="10" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="0.08em">CURRENT STREAK</text>
+<text x="572.0" y="826" fill="#52525c" font-size="10.5" font-weight="400" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" text-anchor="end">23–26 Nov 2026</text>
+<text x="328.0" y="862" fill="#34d399" font-size="26" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace">4</text>
+<text x="351.86" y="860" fill="#767682" font-size="12" font-weight="400" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace">days</text>
+<line x1="594.0" y1="814" x2="594.0" y2="866" stroke="#1e1e24" stroke-width="1"/>
+<text x="616.0" y="826" fill="#767682" font-size="10" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="0.08em">LONGEST STREAK</text>
+<text x="860.0" y="826" fill="#52525c" font-size="10.5" font-weight="400" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" text-anchor="end">13–21 Aug 2026</text>
+<text x="616.0" y="862" fill="#f4f4f6" font-size="26" font-weight="600" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace">9</text>
+<text x="639.86" y="860" fill="#767682" font-size="12" font-weight="400" font-family="&#x27;JetBrains Mono&#x27;, &#x27;SF Mono&#x27;, &#x27;Cascadia Mono&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace">days</text>
 </g>
 </svg>

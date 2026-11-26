@@ -43,10 +43,9 @@ EMPHASIS_PHRASES = (
     "Native clients",
     "Embedded systems",
     "Network infrastructure",
-    "Windows internals and APIs",
-    "Authentication and WAF bypasses",
-    "Cloud IAM misconfigurations",
-    "Software supply chain",
+    "0-day research & Windows internals",
+    "Web & offensive security",
+    "Crypto & cloud security",
 )
 
 STACK_GROUPS = (
@@ -288,9 +287,8 @@ class Sheet:
             f'<text x="{x}" y="{y}" font-size="{size}" font-family="{family}">{markup}</text>'
         )
 
-    def section_header(self, x, y, w, index_label, title, right_label=None):
-        self.text(x, y, index_label, ACCENT, 10.5, 600, mono=True, tracking="0.08em")
-        self.text(x + 22, y, title, TEXT_MUTED, 10.5, 600, mono=True, tracking="0.09em")
+    def section_header(self, x, y, w, title, right_label=None):
+        self.text(x, y, title, TEXT_MUTED, 10.5, 600, mono=True, tracking="0.09em")
         if right_label:
             self.text(x + w, y, right_label, TEXT_DIM, 10.5, 400, mono=True, anchor="end")
 
@@ -333,21 +331,12 @@ class Sheet:
             from { opacity: 0; transform: translateY(6px); }
             to { opacity: 1; transform: translateY(0); }
           }
-          .pulse-ring {
-            transform-box: fill-box;
-            transform-origin: center;
-            animation: pulse 2.8s ease-in-out infinite;
-          }
-          @keyframes pulse {
-            0%, 100% { opacity: 0.28; transform: scale(1); }
-            50% { opacity: 0.08; transform: scale(1.38); }
-          }
           @media (prefers-reduced-motion: reduce) {
-            .card, .pulse-ring { animation: none !important; }
+            .card { animation: none !important; }
           }
         """
         if self.static:
-            css += ".card, .pulse-ring { animation: none !important; }"
+            css += ".card { animation: none !important; }"
         return "\n".join([
             f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.width}" height="{self.height}" '
             f'viewBox="0 0 {self.width} {self.height}" role="img" aria-labelledby="title desc">',
@@ -444,21 +433,7 @@ def render_desktop(profile, stats, static=False):
 
     # --- Card 0: Hero Header ---
     sheet.open_card(pad, pad, inner_w, header_h, "header", delay=0.0)
-    dot_x, dot_y = pad + 24, pad + 24
-    sheet.parts.append(f'<circle class="pulse-ring" cx="{dot_x}" cy="{dot_y}" r="6.5" fill="{ACCENT}" opacity="0.22"/>')
-    sheet.parts.append(f'<circle cx="{dot_x}" cy="{dot_y}" r="3.1" fill="{ACCENT}"/>')
-    sheet.text(dot_x + 12, dot_y + 4, f'@{profile["username"]}', TEXT_BODY, 11.5, 500, mono=True)
-    sheet.text(
-        pad + inner_w - 20,
-        dot_y + 4,
-        f'ACTIVE  ·  {format_timezone_badge(profile.get("timezone", ""))}',
-        TEXT_MUTED,
-        10.5,
-        500,
-        mono=True,
-        anchor="end",
-        tracking="0.08em",
-    )
+    sheet.text(pad + 20, pad + 28, f'@{profile["username"]}', TEXT_BODY, 11.5, 500, mono=True)
     sheet.text(
         pad + 20,
         pad + 58,
@@ -493,7 +468,6 @@ def render_desktop(profile, stats, static=False):
         pad + left_pad_x,
         main_y + 26,
         left_w - 2 * left_pad_x,
-        "01",
         "ENGINEERING",
         "systems · protocols · runtime",
     )
@@ -516,9 +490,8 @@ def render_desktop(profile, stats, static=False):
         pad + left_pad_x,
         research_y + 26,
         left_w - 2 * left_pad_x,
-        "02",
         "SECURITY RESEARCH",
-        "internals · cloud · supply chain",
+        "0-days · web · crypto · cloud",
     )
     sheet.line(pad + left_pad_x, research_y + 36, pad + left_w - left_pad_x, research_y + 36)
     end_y = sheet.prose(
@@ -542,7 +515,7 @@ def render_desktop(profile, stats, static=False):
     sheet.open_card(right_x, main_y, right_w, stack_h, "stack", delay=0.08)
     sx = right_x + 20
     sw = right_w - 40
-    sheet.section_header(sx, main_y + 26, sw, "03", "CORE STACK", f'{len(profile["stack"])} layers')
+    sheet.section_header(sx, main_y + 26, sw, "CORE STACK", f'{len(profile["stack"])} layers')
     sheet.line(sx, main_y + 36, sx + sw, main_y + 36)
 
     # Distribute vertical slack evenly so each hairline sits centered between stack groups.
@@ -574,7 +547,6 @@ def render_desktop(profile, stats, static=False):
         pad + 20,
         activity_y + 24,
         inner_w - 40,
-        "04",
         "ACTIVITY",
         f"github · updated {fetched:%d %b %Y}",
     )
@@ -682,21 +654,7 @@ def render_mobile(profile, stats, static=False):
 
     # --- Header ---
     sheet.open_card(pad, y_header, inner_w, header_h, "header", delay=0.0)
-    dot_x, dot_y = pad + card_pad + 4, y_header + 24
-    sheet.parts.append(f'<circle class="pulse-ring" cx="{dot_x}" cy="{dot_y}" r="6" fill="{ACCENT}" opacity="0.22"/>')
-    sheet.parts.append(f'<circle cx="{dot_x}" cy="{dot_y}" r="2.9" fill="{ACCENT}"/>')
-    sheet.text(dot_x + 11, dot_y + 3.8, f'@{profile["username"]}', TEXT_BODY, 11, 500, mono=True)
-    sheet.text(
-        pad + inner_w - card_pad,
-        dot_y + 3.8,
-        format_timezone_badge(profile.get("timezone", "")),
-        TEXT_MUTED,
-        10,
-        500,
-        mono=True,
-        anchor="end",
-        tracking="0.08em",
-    )
+    sheet.text(pad + card_pad, y_header + 27.8, f'@{profile["username"]}', TEXT_BODY, 11, 500, mono=True)
     sheet.text(
         pad + card_pad,
         y_header + 56,
@@ -725,14 +683,14 @@ def render_mobile(profile, stats, static=False):
 
     # --- Engineering ---
     sheet.open_card(pad, y_about, inner_w, about_h, "engineering", delay=0.05)
-    sheet.section_header(pad + card_pad, y_about + 24, content_w, "01", "ENGINEERING")
+    sheet.section_header(pad + card_pad, y_about + 24, content_w, "ENGINEERING")
     sheet.line(pad + card_pad, y_about + 34, pad + inner_w - card_pad, y_about + 34)
     sheet.prose(pad + card_pad, y_about + 54, profile["about"], prose_max_px, prose_size, prose_lh, para_gap)
     sheet.close_card()
 
     # --- Research ---
     sheet.open_card(pad, y_research, inner_w, research_h, "research", delay=0.10)
-    sheet.section_header(pad + card_pad, y_research + 24, content_w, "02", "SECURITY RESEARCH")
+    sheet.section_header(pad + card_pad, y_research + 24, content_w, "SECURITY RESEARCH")
     sheet.line(pad + card_pad, y_research + 34, pad + inner_w - card_pad, y_research + 34)
     end_y = sheet.prose(pad + card_pad, y_research + 54, profile["research"], prose_max_px, prose_size, prose_lh, para_gap)
     tools_div_y = end_y - 2
@@ -744,7 +702,7 @@ def render_mobile(profile, stats, static=False):
 
     # --- Stack ---
     sheet.open_card(pad, y_stack, inner_w, stack_h, "stack", delay=0.14)
-    sheet.section_header(pad + card_pad, y_stack + 24, content_w, "03", "CORE STACK", f'{len(profile["stack"])} layers')
+    sheet.section_header(pad + card_pad, y_stack + 24, content_w, "CORE STACK", f'{len(profile["stack"])} layers')
     sheet.line(pad + card_pad, y_stack + 34, pad + inner_w - card_pad, y_stack + 34)
     cy = y_stack + 54
     for g_idx, (group_title, items) in enumerate(groups):
@@ -771,7 +729,6 @@ def render_mobile(profile, stats, static=False):
         pad + card_pad,
         y_activity + 24,
         content_w,
-        "04",
         "ACTIVITY",
         f"updated {fetched:%d %b %Y}",
     )
