@@ -1,17 +1,17 @@
 {
   "mode": "daily",
-  "totalContributions": 1135,
+  "totalContributions": 1142,
   "firstContribution": "2023-11-17",
   "currentStreak": {
-    "length": 9,
+    "length": 10,
     "start": "2026-12-01",
-    "end": "2026-12-09"
+    "end": "2026-12-10"
   },
   "longestStreak": {
-    "length": 9,
-    "start": "2026-08-13",
-    "end": "2026-08-21"
+    "length": 10,
+    "start": "2026-12-01",
+    "end": "2026-12-10"
   },
-  "fetched_at": "2026-12-09T18:03:54+00:00",
+  "fetched_at": "2026-12-10T19:54:05+00:00",
   "source": "https://streak-stats.demolab.com/?user=moezii&type=json&timezone=Europe%2FBerlin"
 }
