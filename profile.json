@@ -1,32 +1,31 @@
 {
   "username": "moezii",
-  "timezone": "Europe/Berlin",
   "identity": "systems software engineer",
   "focus": ["distributed systems", "blockchain", "embedded & telemetry", "network infrastructure", "agentic systems", "offensive security"],
   "about": [
-    "Systems software engineer: backend services, cloud infrastructure, and mobile apps.",
-    "Distributed systems, low-latency media/control, concurrent event processing, blockchain, and parallel state-space search.",
+    "Systems software engineer: backend services, cloud infrastructure, and Offsec.",
+    "Distributed systems, low-latency media/control, concurrent event processing, and parallel state-space search.",
     "Native clients, backend services, and protocols: scheduling, message ordering, backpressure, and idempotency under load.",
-    "Embedded systems, control interfaces, live video/telemetry relays, custom input handling. Network infrastructure, VPNs, secure tunnels, self-hosted services, agentic systems."
+    "Embedded systems, control interfaces, live telemetry relays, custom input handling. Network infrastructure, VPNs, secure tunnels, self-hosted services, agentic systems."
   ],
   "research": [
-    "0-day research & Windows internals: privilege escalation, UAC bypasses, reverse engineering (IDA / Ghidra), browser sandbox escapes, and code-execution chains.",
-    "Web & offensive security: Broken Access Control (BAC), XSS (stored, reflected, DOM-based), authentication and WAF bypasses, parser differentials, and protocol abuse.",
+    "0-day research & Windows internals: privilege escalation, UAC bypasses, reverse engineering (Ghidra), browser sandbox escapes, and code-execution chains.",
+    "Web & offensive security: Broken Access Control, XSS, authentication and WAF bypasses, parser differentials, and protocol abuse.",
     "Crypto & cloud security: hot wallet drain attacks, transaction/approval abuse, cloud IAM misconfigurations, cross-tenant isolation, and software supply-chain exposure."
   ],
-  "research_tools": ["Burp Suite", "Nmap", "Nuclei", "IDA", "Ghidra", "Wireshark"],
+  "research_tools": ["Burp Suite", "Nmap", "Nuclei", "Ghidra", "Wireshark"],
   "stack": [
     "Rust / Tokio · Go / Gin",
     "Elixir / Phoenix / OTP",
-    "C++23 / Win32 / D3D11",
-    "Python / FastAPI · MCP · ONNX",
+    "C++23 / Win32",
+    "Python / FastAPI",
     "React · Next.js · TypeScript",
     "React Native · Flutter · Expo",
     "Broadway · RabbitMQ · AMQP",
     "Media transport · IPC · RPC",
     "SQL · NoSQL · vector stores",
     "Linux · Docker · VMware",
-    "Nginx · AWS / GCP",
+    "Nginx · AWS / GCP / Cloudflare",
     "VPNs · Overlay Networks · P2P"
   ]
 }
