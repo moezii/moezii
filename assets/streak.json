@@ -1,6 +1,6 @@
 {
   "mode": "daily",
-  "totalContributions": 1220,
+  "totalContributions": 1222,
   "firstContribution": "2023-11-17",
   "currentStreak": {
     "length": 17,
@@ -12,6 +12,6 @@
     "start": "2026-12-01",
     "end": "2026-12-17"
   },
-  "fetched_at": "2026-12-17T11:05:01+00:00",
-  "source": "https://streak-stats.demolab.com/?user=moezii&type=json&timezone=Europe%2FBerlin"
+  "fetched_at": "2026-12-17T15:25:50+00:00",
+  "source": "https://streak-stats.demolab.com/?user=moezii&type=json"
 }
