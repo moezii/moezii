@@ -807,10 +807,10 @@ def main():
             print(f"Wrote {destination.name}")
     alt = escape(accessible_text(profile, stats), quote=True)
     readme = f'''<picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/terminal-mobile-static.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/terminal-static.svg" />
-  <source media="(max-width: 600px)" srcset="./assets/terminal-mobile.svg" />
-  <img src="./assets/terminal.svg" width="100%" alt="{alt}" />
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/terminal-mobile-static.svg?v={stats['fetched_at'].replace(':', '').replace('+', '')}" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/terminal-static.svg?v={stats['fetched_at'].replace(':', '').replace('+', '')}" />
+  <source media="(max-width: 600px)" srcset="./assets/terminal-mobile.svg?v={stats['fetched_at'].replace(':', '').replace('+', '')}" />
+  <img src="./assets/terminal.svg?v={stats['fetched_at'].replace(':', '').replace('+', '')}" width="100%" alt="{alt}" />
 </picture>
 '''
     (ROOT / "README.md").write_text(readme, encoding="utf-8", newline="\n")
