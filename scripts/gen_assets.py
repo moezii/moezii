@@ -82,7 +82,7 @@ def validate_stats(raw):
 
 
 def refresh_stats(profile):
-    query = urlencode({"user": profile["username"], "type": "json", "timezone": profile["timezone"]})
+    query = urlencode({"user": profile["username"], "type": "json"})
     source = "https://streak-stats.demolab.com/?" + query
     request = Request(source, headers={"User-Agent": "github-profile-renderer/1.0", "Accept": "application/json"})
     with urlopen(request, timeout=30) as response:
